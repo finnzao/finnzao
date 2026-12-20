@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Luiz%20Felipe&fontSize=44&desc=Software%20Engineer%20%C2%B7%20AI%20%C2%B7%20Full-Stack%20%C2%B7%20SaaS&fontAlignY=32&descAlignY=58&descSize=16" alt="Luiz Felipe - Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Luiz%20Felipe&fontSize=44&fontColor=ffffff" alt="Luiz Felipe - Software Engineer" />
 </p>
 
 <p align="center">
+  <b>Software Engineer · AI · Full-Stack · SaaS</b><br/>
   I turn real business problems into production software. Based in Brazil.<br/>
   <sub>Engenheiro de software do Brasil: IA, full-stack e SaaS.</sub>
 </p>
