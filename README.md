@@ -5,7 +5,8 @@
 <p align="center">
   <b>Software Engineer · AI · Full-Stack · SaaS</b><br/>
   I turn real business problems into production software. Based in Brazil.<br/>
-  <sub>Engenheiro de software do Brasil: IA, full-stack e SaaS.</sub>
+  Software Engineering graduate, studying software development for 4+ years.<br/>
+  <sub>Formado em Engenharia de Software, estudo desenvolvimento há mais de 4 anos: IA, full-stack e SaaS.</sub>
 </p>
 
 <p align="center">
