@@ -1,33 +1,26 @@
-# Luiz Felipe
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Luiz%20Felipe&fontSize=44&desc=Software%20Engineer%20%C2%B7%20AI%20%C2%B7%20Full-Stack%20%C2%B7%20SaaS&descAlignY=62" alt="Luiz Felipe - Software Engineer" />
+</p>
 
-Software Engineer from Brazil working with AI, full-stack development and SaaS products.
+<p align="center">
+  I turn real business problems into production software. Based in Brazil.<br/>
+  <sub>Engenheiro de software do Brasil: IA, full-stack e SaaS.</sub>
+</p>
 
-**Stack:** TypeScript · Node.js (NestJS, Fastify) · Next.js · Java (Spring Boot) · Python (FastAPI) · PostgreSQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,py,fastapi,java,spring,postgres,redis,docker&perline=12" alt="TypeScript, Node.js, NestJS, React, Next.js, Python, FastAPI, Java, Spring, PostgreSQL, Redis, Docker" />
+</p>
 
-## SaaS
-| Product | What it does | Status |
-|---|---|---|
-| **Barbearia-Pro** | Management and booking for barbershops. Private code. | Live since Sep 2026: 5 paying customers, 400+ bookings/month |
-| **AtendeRápido** | SaaS for delivery businesses. Private code. | In development |
+### 🚀 Building
+- **Barbearia-Pro**: SaaS for barbershops · 5 paying customers · 400+ bookings/month
+- **AtendeRápido**: SaaS for delivery businesses · in development
 
-## Other projects
-| Project | What it does | Stack |
-|---|---|---|
-| [aclp_back](https://github.com/finnzao/aclp_back) | Monitoring of pretrial release check-ins (private front end) | Java, Spring Boot, PostgreSQL, Next.js |
-| [pdfToMarkDown](https://github.com/finnzao/pdfToMarkDown) | Court case PDFs to Markdown, with local OCR | Python, FastAPI |
-| [TextifyVoice](https://github.com/finnzao/TextifyVoiceDesktopPy) | Offline audio and video transcription | Python, Whisper |
+### 📌 Selected work
+- [**aclp_back**](https://github.com/finnzao/aclp_back): pretrial release check-in monitoring (Java, Spring Boot)
+- [**pdfToMarkDown**](https://github.com/finnzao/pdfToMarkDown): court PDFs to Markdown with local OCR (Python)
+- [**TextifyVoice**](https://github.com/finnzao/TextifyVoiceDesktopPy): offline audio and video transcription (Whisper)
 
-[LinkedIn](https://www.linkedin.com/in/luiz-felipe-8949a6227/) · [Portfolio](https://about-me-kappa-fawn.vercel.app)
-
-<details>
-<summary><b>Português (PT-BR)</b></summary>
-
-Engenheiro de software, do Brasil. Trabalho com IA, desenvolvimento full-stack e produtos SaaS.
-
-- **Barbearia-Pro:** SaaS para barbearias, no ar desde set/2026, com 5 clientes pagantes e mais de 400 agendamentos por mês.
-- **AtendeRápido:** SaaS para delivery, em desenvolvimento.
-- **aclp_back:** acompanhamento de comparecimentos em liberdade provisória.
-- **pdfToMarkDown:** PDF de processo para Markdown, com OCR local.
-- **TextifyVoice:** transcrição offline de áudio e vídeo.
-
-</details>
+<p align="center">
+  <a href="https://www.linkedin.com/in/luiz-felipe-8949a6227/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://about-me-kappa-fawn.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" alt="Portfolio" /></a>
+</p>
