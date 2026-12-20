@@ -11,14 +11,13 @@
   <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,py,fastapi,java,spring,postgres,redis,docker&perline=12" alt="TypeScript, Node.js, NestJS, React, Next.js, Python, FastAPI, Java, Spring, PostgreSQL, Redis, Docker" />
 </p>
 
-### 🚀 Building
-- **Barbearia-Pro**: SaaS for barbershops · 5 paying customers · 400+ bookings/month
-- **AtendeRápido**: SaaS for delivery businesses · in development
-
-### 📌 Selected work
-- [**aclp_back**](https://github.com/finnzao/aclp_back): pretrial release check-in monitoring (Java, Spring Boot)
-- [**pdfToMarkDown**](https://github.com/finnzao/pdfToMarkDown): court PDFs to Markdown with local OCR (Python)
-- [**TextifyVoice**](https://github.com/finnzao/TextifyVoiceDesktopPy): offline audio and video transcription (Whisper)
+### 💡 What I bring
+- **Product and SaaS**: turning business problems into products, from idea to production
+- **Full-stack engineering**: web applications, APIs and integrations
+- **AI engineering**: LLM-powered features, agents and workflow automation
+- **Data and architecture**: data modeling and system design with relational and NoSQL databases
+- **Delivery**: testing, containers and CI/CD
+- **Collaboration**: working closely with users and clients
 
 <p align="center">
   <a href="https://www.linkedin.com/in/luiz-felipe-8949a6227/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
