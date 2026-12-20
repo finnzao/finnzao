@@ -1,22 +1,33 @@
 # Luiz Felipe
 
-Desenvolvedor Full Stack em Salvador. Crio produtos SaaS e desenvolvo sistemas para o Judiciário desde 2023.
+Software Engineer from Brazil working with AI, full-stack development and SaaS products.
 
 **Stack:** TypeScript · Node.js (NestJS, Fastify) · Next.js · Java (Spring Boot) · Python (FastAPI) · PostgreSQL
 
 ## SaaS
-| Produto | O que faz | Status |
+| Product | What it does | Status |
 |---|---|---|
-| **Barbearia-Pro** | Gestão e agendamento para barbearias (NestJS, Next.js, Prisma). Código privado. | No ar desde set/2026: 5 clientes pagantes, 400+ agendamentos/mês |
-| **AtendeRápido** | SaaS para delivery. Código privado. | Em desenvolvimento |
+| **Barbearia-Pro** | Management and booking for barbershops. Private code. | Live since Sep 2026: 5 paying customers, 400+ bookings/month |
+| **AtendeRápido** | SaaS for delivery businesses. Private code. | In development |
 
-## Outros projetos
-| Projeto | O que faz | Stack |
+## Other projects
+| Project | What it does | Stack |
 |---|---|---|
-| [aclp_back](https://github.com/finnzao/aclp_back) | Acompanhamento de comparecimentos em liberdade provisória (frontend privado) | Java, Spring Boot, PostgreSQL, Next.js |
-| [pdfToMarkDown](https://github.com/finnzao/pdfToMarkDown) | PDF de processo para Markdown, com OCR local | Python, FastAPI |
-| [TextifyVoice](https://github.com/finnzao/TextifyVoiceDesktopPy) | Transcrição offline de áudio e vídeo | Python, Whisper |
+| [aclp_back](https://github.com/finnzao/aclp_back) | Monitoring of pretrial release check-ins (private front end) | Java, Spring Boot, PostgreSQL, Next.js |
+| [pdfToMarkDown](https://github.com/finnzao/pdfToMarkDown) | Court case PDFs to Markdown, with local OCR | Python, FastAPI |
+| [TextifyVoice](https://github.com/finnzao/TextifyVoiceDesktopPy) | Offline audio and video transcription | Python, Whisper |
 
-**Fórum Hub** (código privado): [como funciona, em posts](https://www.linkedin.com/in/luiz-felipe-8949a6227/recent-activity/all/)
+[LinkedIn](https://www.linkedin.com/in/luiz-felipe-8949a6227/) · [Portfolio](https://about-me-kappa-fawn.vercel.app)
 
-[LinkedIn](https://www.linkedin.com/in/luiz-felipe-8949a6227/) · [Portfólio](https://about-me-kappa-fawn.vercel.app)
+<details>
+<summary><b>Português (PT-BR)</b></summary>
+
+Engenheiro de software, do Brasil. Trabalho com IA, desenvolvimento full-stack e produtos SaaS.
+
+- **Barbearia-Pro:** SaaS para barbearias, no ar desde set/2026, com 5 clientes pagantes e mais de 400 agendamentos por mês.
+- **AtendeRápido:** SaaS para delivery, em desenvolvimento.
+- **aclp_back:** acompanhamento de comparecimentos em liberdade provisória.
+- **pdfToMarkDown:** PDF de processo para Markdown, com OCR local.
+- **TextifyVoice:** transcrição offline de áudio e vídeo.
+
+</details>
